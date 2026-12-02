@@ -15,4 +15,10 @@ Sample on how to use a PDF as a template and filling it with data
  *Note: See foxitpdfsdk_12_0_win_python\examples\simple_demo\annotation\annotation.py and the value of sn and key as an example.*
  8. pip install FoxitPDFSDKPython3
  9. python pdf_template.py
+ 
+ # Things you should know
+ - template.pdf was created using Foxit PDF Editor
+ - name of the field can be set using Foxit PDF Editor (Form->Select->"Select Annotation"->(select field)->right click properties
+ - SDK can also set the name when creating the field.  The API is Form.AddControl.  
+ - To rename a field call Form.RemoveField to remove the field and re-add the field with Form.AddControl with the new name.
 
